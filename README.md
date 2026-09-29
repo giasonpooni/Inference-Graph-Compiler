@@ -1,16 +1,16 @@
-# Geometric State Inference Engine
+# Notations State Inference Engine
 
-A bounded state-estimation instrument in **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
+**Estimate state from declared observations and models, retaining covariance, innovations and diagnostic limits.**
+
+[Run](#install-and-run) · [Implemented scope](#implemented-scope) · [Research profile](#research-profile) · [Numerics](docs/NUMERICS.md)
 
 ## Notation Systems and this instrument
 
-**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting expert knowledge and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** We develop computational instruments and operational tooling connecting scientific methods, specialized computation and human expertise.
 
-GSIE owns **candidate state estimation and model-conditional uncertainty**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed investigations without absorbing this estimator. Existing NET / `net` / `ciw`, model and exchange identities remain intact. Specialist implementations, calibration, reconciliation, diagnostics and verification retain separate responsibilities.
+GSIE owns candidate state estimation and model-conditional uncertainty. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported investigations without absorbing this estimator. Calibration, reconciliation, diagnostics, verification and evidence admission remain separate responsibilities. Cartesian Graphics develops interactive worlds, simulation technology and digital IP with its own state and review. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
 
-The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → separately authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not validation of a plant model or an actor's true beliefs. Evidence, operation, execution, candidate result and verification remain distinct. General capture/rebuild/agent-container capabilities remain targets; logical containers are not OS security sandboxes. Existing numerical limits and licences are unchanged. Evaluate accepted useful work alongside human effort, cost, rework and domain-specific validation.
-
-This project evolves the specification formerly titled **State-Inferential-Cortex** into a small executable estimator. It consumes declared observations, a prior, dynamics and geometry, and produces estimates with covariance, innovations, residuals and diagnostics. Its outputs are candidate estimates; downstream systems retain responsibility for reconciliation, verification, evidence admission and execution policy.
+The current repository is `Notations-State-Inference-Engine`. Historical Geometric State Inference Engine / GSIE and State-Inferential-Cortex names remain compatibility context. NET / `net` / `ciw`, existing packages, model/exchange contracts and source pins are unchanged.
 
 ## Estimation workflow
 
@@ -27,30 +27,26 @@ flowchart TD
     Posterior -. "separate role" .-> Reconcile["Constraint reconciliation"]
 ```
 
-Solid arrows show the implemented local calculation. The dotted connection names
-an external responsibility; this package does not execute a CBSR handoff.
-Innovation compares the observation with the predicted state; the residual uses
-the posterior. Neither the posterior covariance nor NIS is a physical-validity
-certificate. See the [Instrumentation diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+Solid arrows show the local calculation; the dotted arrow names an external responsibility, not an executable CBSR handoff. Innovation compares an observation with the predicted state; the residual uses the posterior. Covariance and NIS are not physical-validity certificates.
 
 ## Implemented scope
 
 | Capability | Status |
 | --- | --- |
-| Typed observations, priors and model contracts | Strict real numeric types, exact declared covariance symmetry, time/frame/unit checks; at most 64 components |
+| Typed observations, priors and models | Strict real numeric types, exact declared covariance symmetry, time/frame/unit checks; at most 64 components |
 | Linear Gaussian estimation | NumPy Kalman prediction/update; linear solve and guarded Joseph covariance; exact binary64-rational fallback for cancellation-prone covariance |
 | Manifold example | Scalar SO(2) heading, wrapped innovation and local tangent covariance in radians squared |
-| Diagnostics | Innovation, innovation covariance, posterior measurement residual, normalized innovation squared |
-| Reproducible examples | Synthetic scalar trajectory and angle-boundary example; numerical reference tests |
-| Instrument exchange | Source-bound observation import, complete local numerical replay configuration and result export through the pinned SET validator; read-only CIW inspection |
-| Identity separation | Predecessor/transition identities, occurrence-independent numerical-content digest, separate exchange artifact and execution reference |
+| Diagnostics | Innovation, innovation covariance, posterior measurement residual and normalized innovation squared |
+| Examples | Synthetic scalar trajectory and angle-boundary example; numerical reference tests |
+| Exchange | Source-bound observation import, complete local numerical replay configuration and export through the pinned SET validator; read-only CIW inspection |
+| Identity | Predecessor/transition records, occurrence-independent numerical digest, separate exchange artifact and execution reference |
 | EKF/UKF, particle filters, factor graphs, SE(3), GNSS/IMU fusion | Not implemented |
 
-The SO(2) example is a local Gaussian approximation for a concentrated angle distribution. It does not implement arbitrary manifolds or guarantee constraint satisfaction, observability, stability, accuracy, calibration traceability or real-time performance. Field reconstruction remains a possible specialization, rather than the definition of every state.
+The SO(2) example assumes a concentrated angle distribution and local Gaussian approximation. It is not an arbitrary-manifold estimator. No general constraint satisfaction, observability, stability, calibration traceability or real-time guarantee is claimed.
 
 ## Install and run
 
-Use Python 3.11 or later from this repository root:
+Use Python 3.11 or later from the repository root:
 
 ```sh
 python -m pip install -e '.[dev]'
@@ -58,30 +54,38 @@ python examples/replay.py
 python -m pytest -q
 ```
 
-The examples use synthetic observations. See [the numerical contract](docs/NUMERICS.md) for assumptions and failure behavior, and [exchange setup](docs/EXCHANGE.md) for the optional cross-repository checks.
+The examples are synthetic. See [numerical assumptions and refusal behavior](docs/NUMERICS.md) and [optional exchange setup](docs/EXCHANGE.md).
 
 ## Stack role
 
-| Component | Responsibility and connection |
+| Component | Boundary |
 | --- | --- |
-| [Provenance-Preserving Data Acquisition](https://github.com/giasonpooni/Provenance-Preserving-Data-Acquisition) | Retains source artifacts and observations; this estimator imports its shared observation format |
-| **Geometric State Inference Engine** | Estimates state and model-conditional uncertainty from supplied observations and models |
-| [Constraint-Based State Reconciliation](https://github.com/giasonpooni/Constraint-Based-State-Reconciliation) | Reconciles candidates against declared constraints; executable handoff is not implemented here |
-| [State Estimation Evaluation Testbed](https://github.com/giasonpooni/State-Estimation-Evaluation-Testbed) | Owns evaluation; its pinned exchange checker validates this instrument's interchange records |
-| [Evidence and State Management](https://github.com/giasonpooni/Evidence-and-State-Management) | Owns evidence/state admission and history; this instrument does not commit canonical state |
-| [Scientific Computation Runtime](https://github.com/giasonpooni/Scientific-Computation-Runtime) / [Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) | Own execution orchestration and inspection; current connection is read-only exchange inspection |
-| [Geometric Telemetry Engine](https://github.com/giasonpooni/Geometric-Telemetry-Engine) / [Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Supply specialized geometry and coordinate operations through future explicit adapters |
-| [Geospatial State Visualization](https://github.com/giasonpooni/Geospatial-State-Visualization) | Read-only projection; no direct renderer adapter is implemented here |
+| Data Intake / PPDA | Retains source evidence; GSIE imports the shared observation format |
+| GSIE | Estimates state and model-conditional uncertainty |
+| [State Recompiler](https://github.com/giasonpooni/Notations-State-Recompiler) | Separate reconciliation against declared constraints; no executable handoff here |
+| Estimator Bench / SET | Separate evaluation and pinned interchange checks |
+| [State Ledger](https://github.com/giasonpooni/Notations-State-Ledger) | Governed evidence admission and history |
+| [Compute Runtime](https://github.com/giasonpooni/Notations-Compute-Runtime) / NET | Execution orchestration and inspection; current connection is read-only exchange inspection |
+| Geometry providers | Explicit future coordinate/geometry adapters, not automatic integration |
+| [Globe](https://github.com/giasonpooni/Notations-Real-Time-Globe) | Read-only projection; no direct renderer adapter here |
 
-The estimator does not preserve raw sensor evidence, authorize calibration, issue stability certificates or execution warrants, operate actuators, or replace the workbench. Evidence references, declared operation identity, caller-supplied execution identity, result content identity and independent verification remain separate.
+GSIE does not preserve raw evidence, authorize calibration, issue stability certificates/warrants, commit canonical state or operate actuators. Evidence, specification, execution, result and verification identities remain separate.
+
+## Research profile
+
+**Question:** what estimation and uncertainty claims remain valid when models, observations and representations change? Linear and wrapped-angle specimens make that question testable before adding more estimator families.
+
+Evaluate reference error, covariance behavior, missing or incompatible observations, numerical refusals and held-out model mismatch. Compare numerical agreement before measuring performance. A second binding to the same implementation is not independent validation, and a small posterior covariance is not evidence that the physical model is correct.
+
+[Shared research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Python, Julia, Rust, C++ and CUDA can support separately qualified providers; this profile adds none and claims no minimum representation, quantum estimator or new test run.
 
 ## Documentation
 
-- [Architecture and authority boundaries](docs/ARCHITECTURE.md)
+- [Architecture and authority](docs/ARCHITECTURE.md)
 - [Numerical contract and API](docs/NUMERICS.md)
-- [Exchange format and workbench inspection](docs/EXCHANGE.md)
+- [Exchange and inspection](docs/EXCHANGE.md)
 - [Naming and compatibility](docs/NAMING.md)
 
 ## License
 
-Current source, documentation and synthetic examples are **MPL-2.0**, unless a file says otherwise. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Historical revisions retain their original license notices.
+Current source, documentation and synthetic examples are **MPL-2.0**, unless a file says otherwise. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Historical revisions retain their notices. This documentation changes no code, tests, dependencies, licence, permissions or release status.
