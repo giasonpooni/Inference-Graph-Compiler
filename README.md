@@ -8,7 +8,7 @@
 
 **Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** We develop computational instruments and operational tooling connecting scientific methods, specialized computation and human expertise.
 
-GSIE owns candidate state estimation and model-conditional uncertainty. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported investigations without absorbing this estimator. Calibration, reconciliation, diagnostics, verification and evidence admission remain separate responsibilities. Cartesian Graphics develops interactive worlds, simulation technology and digital IP with its own state and review. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
+GSIE owns candidate state estimation and model-conditional uncertainty. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported investigations without absorbing this estimator. Calibration, reconciliation, diagnostics, verification and evidence admission remain separate responsibilities. Cartesian Graphics develops interactive worlds, simulation technology and digital IP with its own state and review. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
 
 The current repository is `Notations-State-Inference-Engine`. Historical Geometric State Inference Engine / GSIE and State-Inferential-Cortex names remain compatibility context. NET / `net` / `ciw`, existing packages, model/exchange contracts and source pins are unchanged.
 
@@ -77,7 +77,7 @@ GSIE does not preserve raw evidence, authorize calibration, issue stability cert
 
 Evaluate reference error, covariance behavior, missing or incompatible observations, numerical refusals and held-out model mismatch. Compare numerical agreement before measuring performance. A second binding to the same implementation is not independent validation, and a small posterior covariance is not evidence that the physical model is correct.
 
-[Shared research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Python, Julia, Rust, C++ and CUDA can support separately qualified providers; this profile adds none and claims no minimum representation, quantum estimator or new test run.
+[Shared research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Python, Julia, Rust, C++ and CUDA can support separately qualified providers; this profile adds none and claims no minimum representation, quantum estimator or new test run.
 
 ## Documentation
 
