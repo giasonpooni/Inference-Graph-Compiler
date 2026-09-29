@@ -2,6 +2,14 @@
 
 A bounded state-estimation instrument in **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
+## Notation Systems and this instrument
+
+**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting expert knowledge and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+
+GSIE owns **candidate state estimation and model-conditional uncertainty**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed investigations without absorbing this estimator. Existing NET / `net` / `ciw`, model and exchange identities remain intact. Specialist implementations, calibration, reconciliation, diagnostics and verification retain separate responsibilities.
+
+The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → separately authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not validation of a plant model or an actor's true beliefs. Evidence, operation, execution, candidate result and verification remain distinct. General capture/rebuild/agent-container capabilities remain targets; logical containers are not OS security sandboxes. Existing numerical limits and licences are unchanged. Evaluate accepted useful work alongside human effort, cost, rework and domain-specific validation.
+
 This project evolves the specification formerly titled **State-Inferential-Cortex** into a small executable estimator. It consumes declared observations, a prior, dynamics and geometry, and produces estimates with covariance, innovations, residuals and diagnostics. Its outputs are candidate estimates; downstream systems retain responsibility for reconciliation, verification, evidence admission and execution policy.
 
 ## Estimation workflow
