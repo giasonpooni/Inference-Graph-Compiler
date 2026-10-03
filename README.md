@@ -4,11 +4,25 @@
 
 [Run](#install-and-run) · [Implemented scope](#implemented-scope) · [Research profile](#research-profile) · [Numerics](docs/NUMERICS.md)
 
-## Notation Systems and this instrument
+## Organization
+
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
+
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
+
+**Repository role:** Geometric State Inference contributes bounded linear Gaussian estimation and a scalar heading example to **Notations Laboratories**. It supports the company's wider state estimation and sensor fusion direction through candidate estimates with explicit covariance and diagnostics; physical applications require calibrated observations, repeatable validation and documented operating envelopes.
+
+## Instrument role
 
 **Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** We develop computational instruments and operational tooling connecting scientific methods, specialized computation and human expertise.
 
-GSIE owns candidate state estimation and model-conditional uncertainty. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported investigations without absorbing this estimator. Calibration, reconciliation, diagnostics, verification and evidence admission remain separate responsibilities. Cartesian Graphics develops interactive worlds, simulation technology and digital IP with its own state and review. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
+GSIE owns candidate state estimation and model-conditional uncertainty. [Notations Systems Terminal](https://github.com/atomtrapping/Notations-Systems-Terminal) composes supported investigations without absorbing this estimator. Calibration, reconciliation, diagnostics, verification and evidence admission remain separate responsibilities. Notations Gaming develops interactive worlds, simulation technology and digital IP with its own state and review. [Current organization](#organization).
 
 The current repository is `Notations-State-Inference-Engine`. Historical Geometric State Inference Engine / GSIE and State-Inferential-Cortex names remain compatibility context. NET / `net` / `ciw`, existing packages, model/exchange contracts and source pins are unchanged.
 
@@ -62,12 +76,12 @@ The examples are synthetic. See [numerical assumptions and refusal behavior](doc
 | --- | --- |
 | Data Intake / PPDA | Retains source evidence; GSIE imports the shared observation format |
 | GSIE | Estimates state and model-conditional uncertainty |
-| [State Recompiler](https://github.com/giasonpooni/Notations-State-Recompiler) | Separate reconciliation against declared constraints; no executable handoff here |
+| [State Recompiler](https://github.com/atomtrapping/Notations-State-Recompiler) | Separate reconciliation against declared constraints; no executable handoff here |
 | Estimator Bench / SET | Separate evaluation and pinned interchange checks |
-| [State Ledger](https://github.com/giasonpooni/Notations-State-Ledger) | Governed evidence admission and history |
-| [Compute Runtime](https://github.com/giasonpooni/Notations-Compute-Runtime) / NET | Execution orchestration and inspection; current connection is read-only exchange inspection |
+| [State Ledger](https://github.com/atomtrapping/Notations-State-Ledger) | Governed evidence admission and history |
+| [Compute Runtime](https://github.com/atomtrapping/Notations-Compute-Runtime) / NET | Execution orchestration and inspection; current connection is read-only exchange inspection |
 | Geometry providers | Explicit future coordinate/geometry adapters, not automatic integration |
-| [Globe](https://github.com/giasonpooni/Notations-Real-Time-Globe) | Read-only projection; no direct renderer adapter here |
+| [Globe](https://github.com/atomtrapping/Notations-Real-Time-Globe) | Read-only projection; no direct renderer adapter here |
 
 GSIE does not preserve raw evidence, authorize calibration, issue stability certificates/warrants, commit canonical state or operate actuators. Evidence, specification, execution, result and verification identities remain separate.
 
@@ -77,7 +91,7 @@ GSIE does not preserve raw evidence, authorize calibration, issue stability cert
 
 Evaluate reference error, covariance behavior, missing or incompatible observations, numerical refusals and held-out model mismatch. Compare numerical agreement before measuring performance. A second binding to the same implementation is not independent validation, and a small posterior covariance is not evidence that the physical model is correct.
 
-[Shared research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Python, Julia, Rust, C++ and CUDA can support separately qualified providers; this profile adds none and claims no minimum representation, quantum estimator or new test run.
+[Historical research protocol](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Python, Julia, Rust, C++ and CUDA can support separately qualified providers; this profile adds none and claims no minimum representation, quantum estimator or new test run.
 
 ## Documentation
 
