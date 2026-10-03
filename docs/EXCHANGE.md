@@ -16,9 +16,9 @@ The adapter loads only `state_estimation_testbed/contracts.py` with SHA-256 `238
 From this project root after installing `.[dev]`, create explicit trusted source checkouts:
 
 ```sh
-git clone https://github.com/giasonpooni/State-Estimation-Evaluation-Testbed.git ../gsie-set
+git clone https://github.com/atomtrapping/Notations-Estimator-Bench.git ../gsie-set
 git -C ../gsie-set checkout 542e672be512bf43b61253f2b2a43cd967cb3062
-git clone https://github.com/giasonpooni/Computational-Instrumentation-Workbench.git ../gsie-ciw
+git clone https://github.com/atomtrapping/Notations-Systems-Terminal.git ../gsie-ciw
 git -C ../gsie-ciw checkout 1ec11eb46bcf19ec57b40603dcd5921d284307ff
 python -m pip install 'websockets==16.0'
 mkdir -p output

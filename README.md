@@ -37,7 +37,7 @@ Solid arrows show the implemented local calculation. The dotted connection names
 an external responsibility; this package does not execute a CBSR handoff.
 Innovation compares the observation with the predicted state; the residual uses
 the posterior. Neither the posterior covariance nor NIS is a physical-validity
-certificate. See the [Instrumentation diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+certificate. See the [Instrumentation diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Implemented scope
 
@@ -70,14 +70,14 @@ The examples use synthetic observations. See [the numerical contract](docs/NUMER
 
 | Component | Responsibility and connection |
 | --- | --- |
-| [Provenance-Preserving Data Acquisition](https://github.com/giasonpooni/Provenance-Preserving-Data-Acquisition) | Retains source artifacts and observations; this estimator imports its shared observation format |
+| [Provenance-Preserving Data Acquisition](https://github.com/atomtrapping/Notations-Data-Intake) | Retains source artifacts and observations; this estimator imports its shared observation format |
 | **Geometric State Inference Engine** | Estimates state and model-conditional uncertainty from supplied observations and models |
-| [Constraint-Based State Reconciliation](https://github.com/giasonpooni/Constraint-Based-State-Reconciliation) | Reconciles candidates against declared constraints; executable handoff is not implemented here |
-| [State Estimation Evaluation Testbed](https://github.com/giasonpooni/State-Estimation-Evaluation-Testbed) | Owns evaluation; its pinned exchange checker validates this instrument's interchange records |
-| [Evidence and State Management](https://github.com/giasonpooni/Evidence-and-State-Management) | Owns evidence/state admission and history; this instrument does not commit canonical state |
-| [Scientific Computation Runtime](https://github.com/giasonpooni/Scientific-Computation-Runtime) / [Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) | Own execution orchestration and inspection; current connection is read-only exchange inspection |
-| [Geometric Telemetry Engine](https://github.com/giasonpooni/Geometric-Telemetry-Engine) / [Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Supply specialized geometry and coordinate operations through future explicit adapters |
-| [Geospatial State Visualization](https://github.com/giasonpooni/Geospatial-State-Visualization) | Read-only projection; no direct renderer adapter is implemented here |
+| [Constraint-Based State Reconciliation](https://github.com/atomtrapping/Notations-State-Recompiler) | Reconciles candidates against declared constraints; executable handoff is not implemented here |
+| [State Estimation Evaluation Testbed](https://github.com/atomtrapping/Notations-Estimator-Bench) | Owns evaluation; its pinned exchange checker validates this instrument's interchange records |
+| [Evidence and State Management](https://github.com/atomtrapping/Notations-State-Ledger) | Owns evidence/state admission and history; this instrument does not commit canonical state |
+| [Scientific Computation Runtime](https://github.com/atomtrapping/Notations-Compute-Runtime) / [Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) | Own execution orchestration and inspection; current connection is read-only exchange inspection |
+| [Geometric Telemetry Engine](https://github.com/atomtrapping/Notations-Telemetry-Engine) / [Curved Surface Runtime](https://github.com/atomtrapping/Notations-Surface-RunTime) | Supply specialized geometry and coordinate operations through future explicit adapters |
+| [Geospatial State Visualization](https://github.com/atomtrapping/Notations-Real-Time-Globe) | Read-only projection; no direct renderer adapter is implemented here |
 
 The estimator does not preserve raw sensor evidence, authorize calibration, issue stability certificates or execution warrants, operate actuators, or replace the workbench. Evidence references, declared operation identity, caller-supplied execution identity, result content identity and independent verification remain separate.
 

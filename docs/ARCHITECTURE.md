@@ -49,7 +49,7 @@ and unknown cross-dependence cannot be inferred from this graph.
 Transition identity binds predecessor and configuration. Numerical-content
 identity, exchange-result identity and caller-supplied execution identity remain
 separate, as specified below; repeating this computation is not independent
-verification. See the [Instrumentation diagram atlas](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/DIAGRAMS.md).
+verification. See the [Instrumentation diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Identity separation
 

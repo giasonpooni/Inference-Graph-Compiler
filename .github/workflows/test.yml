@@ -17,13 +17,13 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - uses: actions/checkout@v4
         with:
-          repository: giasonpooni/State-Estimation-Evaluation-Testbed
+          repository: atomtrapping/Notations-Estimator-Bench
           ref: 542e672be512bf43b61253f2b2a43cd967cb3062
           path: .external/set
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          repository: giasonpooni/Computational-Instrumentation-Workbench
+          repository: atomtrapping/Notations-Systems-Terminal
           ref: 1ec11eb46bcf19ec57b40603dcd5921d284307ff
           path: .external/ciw
           persist-credentials: false
