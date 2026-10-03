@@ -1,8 +1,20 @@
 # Geometric State Inference Engine
 
-A bounded state-estimation instrument in **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
+A bounded state-estimation instrument in **Notation Systems Inc's computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
 This project evolves the specification formerly titled **State-Inferential-Cortex** into a small executable estimator. It consumes declared observations, a prior, dynamics and geometry, and produces estimates with covariance, innovations, residuals and diagnostics. Its outputs are candidate estimates; downstream systems retain responsibility for reconciliation, verification, evidence admission and execution policy.
+
+## Organization
+
+**Notation Systems Inc** is the parent organization.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics and interactive worlds. |
+| **Notations Manufacturing** | Industrial design, materials and manufacturing systems. |
+| **Notations Laboratories** | Research, scientific computing, simulation and experimental validation. |
+
+This repository contributes geometric state estimation tools to **Notations Laboratories**, supporting industrial and simulation workflows across the divisions.
 
 ## Estimation workflow
 
