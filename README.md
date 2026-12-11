@@ -1,4 +1,4 @@
-# Notations State Inference Engine
+# Inference Graph Compiler
 
 **Estimate state from declared observations and models, retaining covariance, innovations and diagnostic limits.**
 
